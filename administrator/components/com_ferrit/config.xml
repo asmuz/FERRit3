@@ -3,7 +3,7 @@
         <fieldset label="COM_FERRIT_CONFIG" name="referrers">
             <field name="max_levels" label="COM_FERRIT_MAX_LEVELS_LBL" description="COM_FERRIT_MAX_LEVELS_DESC" type="text" default="3" required="1" filter="integer" />
             
-            <field name="var_name" default="referrer_id" label="COM_FERRIT_VAR_NAME_LBL"
+            <field name="var_name" default="ref" label="COM_FERRIT_VAR_NAME_LBL"
                    description="COM_FERRIT_VAR_NAME_DESC" type="text" />
                    
             <field name="first_last" default="1" label="COM_FERRIT_FIRST_LAST_LBL" class="btn-group btn-group-yesno"

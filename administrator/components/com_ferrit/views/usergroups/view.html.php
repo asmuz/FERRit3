@@ -105,7 +105,6 @@ class FerritViewUserGroups extends JViewLegacy {
             JToolBarHelper::preferences('com_ferrit');
         }
 
-        JToolbarHelper::custom('license', 'license.png', 'license_f2.png', 'COM_FERRIT_CHECK_LICENSE', false);
 
 
         //Set sidebar action - New in 3.0

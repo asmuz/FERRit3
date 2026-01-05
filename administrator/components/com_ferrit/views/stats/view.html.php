@@ -73,7 +73,6 @@ class FerritViewStats extends JViewLegacy {
 
         if ($canDo->get('core.admin')) {
             JToolBarHelper::preferences('com_ferrit');
-            JToolbarHelper::custom('license', 'lecense.png', 'license_h.png', 'License', false);
         }
 
         //Set sidebar action - New in 3.0
@@ -91,7 +90,6 @@ class FerritViewStats extends JViewLegacy {
                  );
         }
 
-        JToolbarHelper::custom('license', 'license.png', 'license_f2.png', 'COM_FERRIT_CHECK_LICENSE', false);
 
 
     }

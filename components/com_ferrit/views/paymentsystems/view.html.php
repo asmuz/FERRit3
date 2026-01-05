@@ -4,7 +4,6 @@
  * @version     1.0.0
  * @package     com_ferrit
  * @copyright   © 2014. Все права защищены.
- * @license     GNU General Public License версии 2 или более поздней; Смотрите LICENSE.txt
  * @author      Alexander <alx.polyakov@gmail.com> - http://alx-pc.no-ip.org/
  */
 // No direct access
@@ -69,7 +68,6 @@ class FerritViewPaymentsystems extends JViewLegacy {
                 JToolBarHelper::editList('paymentsystem.edit', 'JTOOLBAR_EDIT');
             }
         }
-        JToolbarHelper::custom('license', 'license.png', 'license_f2.png', 'COM_FERRIT_CHECK_LICENSE', false);
 
 
         if ($canDo->get('core.edit.state')) {

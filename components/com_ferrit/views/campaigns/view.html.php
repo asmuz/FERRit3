@@ -4,7 +4,6 @@
  * @version     1.0.0
  * @package     com_ferrit
  * @copyright   © 2014. Все права защищены.
- * @license     GNU General Public License версии 2 или более поздней; Смотрите LICENSE.txt
  * @author      Alexander <alx.polyakov@gmail.com> - http://alx-pc.no-ip.org/
  */
 // No direct access
@@ -126,7 +125,6 @@ class FerritViewCampaigns extends JViewLegacy {
             if (isset($this->items[0]->checked_out)) {
                 JToolBarHelper::custom('campaigns.checkin', 'checkin.png', 'checkin_f2.png', 'JTOOLBAR_CHECKIN', true);
             }
-            JToolbarHelper::custom('license', 'license.png', 'license_f2.png', 'COM_FERRIT_CHECK_LICENSE', false);
 
         }
 

@@ -12,6 +12,15 @@ jimport('joomla.plugin.plugin');
 JFormHelper::loadFieldClass('list');
 jimport('joomla.plugin.plugin');
 JLoader::register('JSFactory', JPATH_ROOT .'/components/com_jshopping/lib/factory.php');
+
+// Безопасная регистрация класса JshoppingModelBaseadmin
+if (!class_exists('JshoppingModelBaseadmin')) {
+    $adminModelPath = JPATH_ROOT . '/components/com_jshopping/models/baseadmin.php';
+    if (file_exists($adminModelPath)) {
+        require_once $adminModelPath;
+    }
+}
+
 if (!class_exists('FerritHelper')){
     require JPATH_SITE .'/administrator/components/com_ferrit/helpers/ferrit.php';
 }

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<access component="com_ferrit">
+	<section name="component">
+		<action name="core.admin" title="JACTION_ADMIN" description="JACTION_ADMIN_COMPONENT_DESC" />
+		<action name="core.manage" title="JACTION_MANAGE" description="JACTION_MANAGE_COMPONENT_DESC" />
+		<action name="core.create" title="JACTION_CREATE" description="JACTION_CREATE_COMPONENT_DESC" />
+		<action name="core.delete" title="JACTION_DELETE" description="JACTION_DELETE_COMPONENT_DESC" />
+		<action name="core.edit" title="JACTION_EDIT" description="JACTION_EDIT_COMPONENT_DESC" />
+		<action name="core.edit.state" title="JACTION_EDITSTATE" description="JACTION_EDITSTATE_COMPONENT_DESC" />
+		<action name="core.edit.own" title="JACTION_EDITOWN" description="JACTION_EDITOWN_COMPONENT_DESC" />
+        <action name="core.edit.own" title="JACTION_EDITOWN" description="JACTION_EDITOWN_COMPONENT_DESC" />
+        <action name="campaigns.viewlist" title="ACTION_CAMPAIGNS_VIEWLIST_TITLE" description="ACTION_CAMPAIGNS_VIEWLIST_DESC" />
+        <action name="campaigns.manage" title="ACTION_CAMPAIGNS_MANAGE_TITLE" description="ACTION_CAMPAIGNS_MANAGE_DESC" />
+        <action name="campaigns.editown" title="ACTION_CAMPAIGNS_EDIT_OWN_TITLE" description="ACTION_CAMPAIGNS_EDIT_OWN_DESC" />
+        <action name="withdraws.viewlist" title="WITHDRAWS_VIEWLIST_TITLE" description="WITHDRAWS_VIEWLIST_DESC" />
+        <action name="withdraws.markpayed" title="WITHDRAWS_MARKPAYED_TITLE" description="WITHDRAWS_MARKPAYED_DESC" />
+        <action name="withdraws.dashboard" title="WITHDRAWS_DASHBOARD_TITLE" description="WITHDRAWS_DASHBOARD_DESC" />
+
+        <!--
+        <action name="withdraws.markunpayed" title="WITHDRAWS_MARKUNPAYED_TITLE" description="WITHDRAWS_MARKUNPAYED_DESC" />
+        -->
+        <action name="users.viewlist" title="USERS_VIEWLIST_TITLE" description="USERS_VIEWLIST_DESC" />
+
+
+
+	</section>
+    
+</access>

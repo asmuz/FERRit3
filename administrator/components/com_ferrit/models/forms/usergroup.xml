@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset>
+
+        <field name="id" type="text" default="0" label="COM_FERRIT_FORM_LBL_USERGROUP_ID"
+               readonly="true" class="readonly"
+               description="JGLOBAL_FIELD_ID_DESC"/>
+
+        <field name="title" type="text"
+
+               label="COM_FERRIT_FORM_LBL_USERGROUP_TITLE"
+               description="COM_FERRIT_FORM_DESC_USERGROUP_TITLE"
+
+
+                />
+
+        <field name="created_by" type="createdby" default=""
+               label="COM_FERRIT_FORM_LBL_USERGROUP_CREATED_BY"
+               description="COM_FERRIT_FORM_DESC_USERGROUP_CREATED_BY"/>
+
+        <field
+                name="state"
+                type="list"
+                label="JSTATUS"
+                description="JFIELD_PUBLISHED_DESC"
+                class="inputbox"
+                size="1"
+                default="1">
+            <option value="1">JPUBLISHED</option>
+            <option value="0">JUNPUBLISHED</option>
+            <option value="2">JARCHIVED</option>
+            <option value="-2">JTRASHED</option>
+        </field>
+
+        <field name="is_default" type="radio" class="btn-group"
+               description="COM_FERRIT_FORM_DESC_IS_DEFAULT"
+               label="COM_FERRIT_FORM_LBL_IS_DEFAULT"
+               default="0" size="1">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+       </field>
+
+        <field name="logic" type="list"
+                default="or"
+                class="inputbox" size="1"
+                description="COM_FERRIT_FORM_DESC_PROMOTION_LOGIC"
+                label="COM_FERRIT_FORM_LBL_PROMOTION_LOGIC"
+                >
+            <option value="or">COM_FERRIT_FORM_PROMOTION_LOGIC_OPTION_OR</option>
+            <option value="and">COM_FERRIT_FORM_PROMOTION_LOGIC_OPTION_AND</option>
+        </field>
+
+        <field name="min_sum" type="text" label="COM_FERRIT_FORM_MIN_SUM_LBL"
+                description="COM_FERRIT_FORM_MIN_SUM_DESC" class="inputbox validate-numeric" filter="float" />
+
+        <field name="count_mode" label="COM_FERRIT_FORM_QUANTITY_COUNT_LBL" type="list" class="inputbox" default="children">
+            <option value="children">COM_FERRIT_FORM_DIRECT_CHILDREN</option>
+            <option value="tree">COM_FERRIT_FORM_TREE_SIZE</option>
+        </field>
+        <field name="min_quantity" type="text" label="COM_FERRIT_FORM_MIN_QUANTITY_LBL"
+               description="COM_FERRIT_FORM_MIN_QUANTITY_DESC" class="inputbox validate-numeric" filter="integer" />
+
+        <field name="ordering" type="text" label="JFIELD_ORDERING_LABEL"
+               description="JFIELD_ORDERING_DESC" size="6"
+               default="0" />
+
+        <field name="checked_out" type="hidden" filter="unset"/>
+        <field name="checked_out_time" type="hidden" filter="unset"/>
+
+    </fieldset>
+
+</form>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset>
+
+
+        <field name="id" type="text" default="0" label="COM_FERRIT_FORM_LBL_CAMPAIN_ID"
+               readonly="true" class="readonly"
+               description="JGLOBAL_FIELD_ID_DESC" />
+
+
+
+        <field name="title" type="text" label="JGLOBAL_TITLE"
+               description="JFIELD_TITLE_DESC"
+               class="input-xxlarge input-large-text"
+               size="40"
+               required="true" />
+        <field name="first_last"  label="COM_FERRIT_CAMPAIGN_FIRST_LAST_LBL"
+               description="COM_FERRIT_CAMPAIGN_FIRST_LAST_DESC" type="radio" class="btn-group" default="0">
+            <option value="1">COM_FERRIT_FIRST_OPTION</option>
+            <option value="0">COM_FERRIT_LAST_OPTION</option>
+        </field>
+
+        <field name="created_by" type="createdby" default=""
+               label="COM_FERRIT_FORM_LBL_CAMPAIN_CREATED_BY"
+               description="COM_FERRIT_FORM_DESC_CAMPAIN_CREATED_BY"  />
+
+        <field
+                name="state"
+                type="radio"	class="btn-group"
+                label="JSTATUS"
+                description="JFIELD_PUBLISHED_DESC"
+
+                size="1"
+                default="1">
+            <option value="1">JPUBLISHED</option>
+            <option value="0">JUNPUBLISHED</option>
+            <option value="2">JARCHIVED</option>
+            <option value="-2">JTRASHED</option>
+        </field>
+
+
+
+
+        <field name="item_id" type="referrersitem" label="Item" multiple="1" size="10" />
+        <field type="radio" name="payment_type" class="payment_type btn-group" default="absolute" label="COM_FERRIT_PAYMENT_TYPE">
+            <option value="absolute">COM_FERRIT_ABSOLUTE</option>
+            <option value="percent">COM_FERRIT_PERCENT</option>
+        </field>
+        <field type="text" class="validate-wages required wages" name="wages" label="TOTAL_WAGES_LBL" default="" readonly="true"   />
+        <field name="levels" type="campaignlevels"  label="COM_FERRIT_PREMIUMS_FOR_REFERRERS" class=" validate-campaignlevels required"/>
+
+        <field name="approved" type="radio"	class="btn-group" label="COM_FERRIT_APPROVED_LBL" default="0" size="1">
+            <option value="1">JYES</option>
+            <option value="0">JNO</option>
+        </field>
+
+        <field name="publish_up" type="calendar"
+               label="COM_FERRIT_FIELD_PUBLISH_UP_LABEL" description="COM_FERRIT_FIELD_PUBLISH_UP_DESC"
+               format="%Y-%m-%d %H:%M:%S" size="22"
+               filter="user_utc" />
+
+        <field name="publish_down" type="calendar"
+               label="COM_FERRIT_FIELD_PUBLISH_DOWN_LABEL" description="COM_FERRIT_FIELD_PUBLISH_DOWN_DESC"
+               format="%Y-%m-%d %H:%M:%S" size="22"
+               filter="user_utc" />
+
+        <field type="sql" name="recipient_user_id"
+               label="COM_FERRIT_RECIPIENT_USER_ID_LBL"
+               query="SELECT id as value, CONCAT(name, '(', username, ')') as recipient_user_id from #__users ORDER BY CONCAT(name, '(', username, ')')"
+                >
+            <option value="">COM_FERRIT_EMPTY_RECIPIENT_OPTION</option>
+                </field>
+
+        <field name="checked_out" type="hidden" filter="unset" />
+        <field name="checked_out_time" type="hidden" filter="unset" />
+
+    </fieldset>
+
+</form>

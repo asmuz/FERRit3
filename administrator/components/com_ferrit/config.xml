@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+                        <config>
+        <fieldset label="COM_FERRIT_CONFIG" name="referrers">
+            <field name="max_levels" label="COM_FERRIT_MAX_LEVELS_LBL" description="COM_FERRIT_MAX_LEVELS_DESC" type="text" default="3" required="1" filter="integer" />
+            
+            <field name="var_name" default="referrer_id" label="COM_FERRIT_VAR_NAME_LBL"
+                   description="COM_FERRIT_VAR_NAME_DESC" type="text" />
+                   
+            <field name="first_last" default="1" label="COM_FERRIT_FIRST_LAST_LBL" class="btn-group btn-group-yesno"
+                   description="COM_FERRIT_FIRST_LAST_DESC" type="radio">
+                <option value="1">COM_FERRIT_FIRST_OPTION</option>
+                <option value="0">COM_FERRIT_LAST_OPTION</option>
+            </field>
+
+            <field name="cookie_duration"  label="COM_FERRIT_COOKIE_DAYS_LBL"
+                   description="COM_FERRIT_COOKIE_DAYS_DESC" type="text" filter="integer" default="365" />
+
+<field name="note2" type="note" label="COM_FERRIT_NOTE2" />
+            <field name="spacer_comission" type="spacer" class="text" label="COM_FERRIT_SYSTEM_COMISSION" />
+            
+            <field name="system_comission_abs"
+                   label="COM_FERRIT_SYSTEM_COMISSION_ABS_LBL" type="text"
+                    />
+            <field name="system_comission_percent"  label="COM_FERRIT_SYSTEM_COMISSION_PERCENT_LBL"
+                   type="text" />
+
+            <field name="system_comission_min"  label="COM_FERRIT_SYSTEM_COMISSION_MIN_LBL"
+                   type="text" />
+
+
+<field name="note3" type="note" label="COM_FERRIT_NOTE3" />
+            
+            <field name="withdraw_min" type="text" default="0"
+                   label="COM_FERRIT_WITHDRAW_MIN_LBL"/>
+            <field name="withdraw_multiplicity" type="text"  default="1"
+                   label="COM_FERRIT_WITHDRAW_MULTIPLICITY_LBL"/>
+
+<field name="note4" type="note" label="COM_FERRIT_NOTE4" />
+            <field name="frontend_admins_group" type="usergroup"
+                   label="COM_FERRIT_CONFIG_FIELD_FRONTEND_ADMIN_USER_GROUP_LABEL"
+                   description="COM_FERRIT_CONFIG_FIELD_FRONTEND_ADMIN_USER_GROUP_DESC"/>            
+            <field name="decimals" label="COM_FERRIT_DECIMALS_LBL" type="integer" first="0" last="4" step="1" default="2"></field>
+            <field name="frontend_decimals" type="integer" first="0" last="4" step="1" default="2"
+                   label="COM_FERRIT_FRONTEND_DECIMALS_LBL" description="COM_FERRIT_FRONTEND_DECIMALS_DESC" />
+
+            <field name="frontend_min_thousand_separator" type="list"  default="1000"
+                   label="COM_FERRIT_FRONTEND_MIN_THOUSAND_SEPARATOR_LBL" description="COM_FERRIT_FRONTEND_MIN_THOUSAND_SEPARATOR_DESC" >
+                <option value="1000">1 000</option>
+                <option value="10000">10 000</option>
+                <option value="100000">100 000</option>
+                <option value="1000000">1000 000</option>
+            </field>
+
+            <field name="registration_bonus" type="text"  default="0"  label="COM_FERRIT_REGISTRATION_BONUS_LBL"
+                    description="COM_FERRIT_REGISTRATION_BONUS_DESC" filter="int"
+                    />
+            <field name="registration_bonus_type" type="list" default="0" label="COM_FERRIT_REGISTRATION_BONUS_TYPE_LBL"
+                    description="COM_FERRIT_REGISTRATION_BONUS_TYPE_DESC">
+                <option value="0">COM_FERRIT_NO_BONUS</option>
+                <option value="1">COM_FERRIT_VIRTUAL_BONUS</option>
+                <option value="2">COM_FERRIT_REAL_BONUS</option>
+            </field>
+
+        </fieldset>
+        <fieldset name="LICENSE">
+<field name="note5" type="note" label="COM_FERRIT_NOTE5" />        
+            <field type="text" name="domain" default="" label="DOMAINS" description="COM_FERRIT_DOMAINS_SEPARATED_BY_COMMA"/>
+            <field type="textarea" name="license_private_key" rows="6" cols="80" label="COM_FERRIT_LICENSE_PRIVATE_KEY_LBL"
+                   class="row-fluid span7"
+                   description="COM_FERRIT_LICENSE_DESC"></field>
+            <field type="textarea" name="license_public_key" rows="6" cols="80" label="COM_FERRIT_LICENSE_LBL"
+                   class="row-fluid span7"
+                   description="COM_FERRIT_LICENSE_DESC"></field>
+
+        </fieldset>
+        <fieldset label="COM_FERRIT_REGISTER_NOTIFICATION" name="notifications">
+<field name="note1" type="note" label="COM_FERRIT_NOTE1" />            
+            <field type="radio" default="0" class="btn-group btn-group-yesno" name="on_referrer_register" label="COM_FERRIT_ON_REFERRER_REGISTER_LBL" description="COM_FERRIT_ON_REFERRER_REGISTER_DESC">
+                <option value="1" >JYES</option>
+                <option value="0" >JNO</option>
+            </field>
+
+            <field type="radio" default="0" class="btn-group btn-group-yesno" name="on_withdraw_request_create"
+                   label="COM_FERRIT_ON_WITHDRAW_REQUEST_CREATE_LBL" description="COM_FERRIT_ON_WITHDRAW_REQUEST_CREATE_DESC">
+                <option value="1" >JYES</option>
+                <option value="0" >JNO</option>
+            </field>
+            <field type="radio" default="0" class="btn-group btn-group-yesno"
+                   name="on_withdraw_request_complete" label="COM_FERRIT_ON_WITHDRAW_REQUEST_COMPLETE_LBL"
+                   description="COM_FERRIT_ON_WITHDRAW_REQUEST_COMPLETE_DESC">
+                <option value="1" >JYES</option>
+                <option value="0" >JNO</option>
+            </field>
+            <field name="message_format" class="btn-group btn-group-yesno" type="radio" default="1" label="COM_FERRIT_MESSAGE_FORMAT_LBL" description="COM_FERRIT_MESSAGE_FORMAT_DESC">
+                <option value="1" >HTML</option>
+                <option value="0" >TEXT</option>
+            </field>            
+            <field name="note11" type="note" description="COM_FERRIT_EMAIL_VARS" />
+
+            <field type="text" default="" name="register_subj"  label="COM_FERRIT_REGISTER_SUBJ_LBL" description="COM_FERRIT_REGISTER_SUBJ_DESC" />
+            <field type="editor" default="" name="register_text"  label="COM_FERRIT_REGISTER_TEXT_LBL" description="COM_FERRIT_REGISTER_TEXT_DESC"
+                   filter="JComponentHelper::filterText"/>
+
+            <field type="text" default="" name="withdraw_request_create_subj"  label="COM_FERRIT_WITHDRAW_REQUEST_CREATE_SUBJ_LBL" description="WITHDRAW_REQUEST_CREATE_SUBJ_DESC" />
+            <field type="editor" default="" name="withdraw_request_create_text"  label="COM_FERRIT_WITHDRAW_REQUEST_CREATE_TEXT_LBL" description="WITHDRAW_REQUEST_CREATE_TEXT_DESC"
+                   filter="JComponentHelper::filterText"/>
+
+            <field type="text" default="" name="withdraw_request_complete_subj"  label="COM_FERRIT_WITHDRAW_REQUEST_COMPLETE_SUBJ_LBL" description="COM_FERRIT_WITHDRAW_REQUEST_COMPLETE_SUBJ_DESC" />
+            <field type="editor" default="" name="withdraw_request_complete_text"  label="COM_FERRIT_WITHDRAW_REQUEST_COMPLETE_TEXT_LBL" description="COM_FERRIT_WITHDRAW_REQUEST_COMPLETE_TEXT_DESC"
+                   filter="JComponentHelper::filterText"/>
+
+            <field type="radio" name="on_group_change">
+                <option value="1" >JYES</option>
+                <option value="0" >JNO</option>
+            </field>
+            <field type="text" default="" name="group_change_subj"  label="COM_FERRIT_GROUP_CHANGE_SUBJ_LBL"
+                   description="COM_FERRIT_GROUP_CHANGE_SUBJ_DESC" />
+            <field type="editor" default="" name="group_change_body"
+                   label="COM_FERRIT_GROUP_CHANGE_TEXT_LBL"
+                   description="COM_FERRIT_GROUP_CHANGE_TEXT_DESC"
+                   filter="JComponentHelper::filterText"/>
+
+        </fieldset>
+
+        <fieldset
+                name="permissions"
+                description="JCONFIG_PERMISSIONS_DESC"
+                label="JCONFIG_PERMISSIONS_LABEL">
+
+            <field
+                    name="rules" type="rules" component="com_ferrit"
+                    class="inputbox" filter="rules" validate="rules"
+                    label="JCONFIG_PERMISSIONS_LABEL"
+                    section="component" />
+        </fieldset>
+
+        </config>

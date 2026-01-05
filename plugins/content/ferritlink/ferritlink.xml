@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" version="3.0" group="content" method="upgrade">
+	<name>plg_content_ferritlink</name>
+    <author>AsmuZ</author>
+    <copyright><![CDATA[ (c) 2016 Vasiliy Asmuz]]></copyright>
+    <license>GNU/GPL http://www.gnu.org/copyleft/gpl.html</license>
+    <authorEmail>asmuz@mail.ru</authorEmail>
+    <authorUrl>http://www.asmuz.ru</authorUrl>
+	<version>1.0.16</version>
+	<description><![CDATA[PLG_CONTENT_FERRITINK_XML_DESC]]></description>
+	<files>
+		<filename plugin="ferritlink">ferritlink.php</filename>
+		<filename>index.html</filename>
+	</files>
+
+	<languages>
+		<language tag="en-GB">en-GB.plg_content_ferritlink.ini</language>
+		<language tag="en-GB">en-GB.plg_content_ferritlink.sys.ini</language>
+        <language tag="ru-RU">ru-RU.plg_content_ferritlink.ini</language>
+        <language tag="ru-RU">ru-RU.plg_content_ferritlink.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+
+			</fieldset>
+		</fields>
+	</config>
+<scriptfile>plg_ferritlink.php</scriptfile></extension>

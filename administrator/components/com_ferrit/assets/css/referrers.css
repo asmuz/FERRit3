@@ -1,0 +1,22 @@
+.icon-48-users {
+      background-image: url(../images/l_users.png);
+      padding-left:60px!important;
+}
+
+.icon-48-user {
+      background-image: url(../images/l_users.png);
+      padding-left:60px!important;
+}
+fieldset.adminform  label.campaignlevels {max-width: 50%; width:50%;}
+fieldset.adminform  label.campaignlevels b {display: inline-block; cursor: pointer; padding: 0 10px; }
+#jform_levels-add-button {cursor: pointer}
+
+i.icon-unpayed {width: 16px; height: 16px; background: url('../images/money_delete.png') top left no-repeat; }
+i.icon-payed {width: 16px; height: 16px; background: url('../images/money_add.png') top left no-repeat;}
+.date.nowrap.center {width: 8em;}
+
+.chart-container {width: 800px; height: 400px; clear: both;}
+.nolabel .control-label {display: none;}
+.nolabel .controls {margin-left: 0!important;}
+
+#toolbar-license {float: right}

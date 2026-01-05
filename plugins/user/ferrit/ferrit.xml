@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/**
+ * @copyright	Copyright (c) 2014 alx. All rights reserved.
+ * @license		GNU General Public License version 2 or later; see LICENSE.txt
+ */
+-->
+<extension type="plugin" version="3.0" group="user" method="upgrade">
+	<name>plg_user_ferrit</name>
+	<author/>
+	<creationDate>September 2014</creationDate>
+	<copyright>Copyright (c) 2014 alx. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail/>
+	<authorUrl/>
+	<version>1.0.16</version>
+	<description>
+	<![CDATA[
+		
+	]]>
+	</description>
+
+	<files>
+		<filename plugin="ferrit">ferrit.php</filename>
+		<filename>index.html</filename>
+	</files>
+
+	<languages>
+		<language tag="en-GB">en-GB.plg_user_ferrit.ini</language>
+		<language tag="en-GB">en-GB.plg_user_ferrit.sys.ini</language>
+        <language tag="ru-RU">ru-RU.plg_user_ferrit.ini</language>
+        <language tag="ru-RU">ru-RU.plg_user_ferrit.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic">
+
+			</fieldset>
+		</fields>
+	</config>
+<scriptfile>plg_ferrit.php</scriptfile></extension>

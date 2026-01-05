@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fieldset>
+
+        <field name="id" type="text" default="0" label="COM_FERRIT_FORM_LBL_USER_ID"
+               readonly="true" class="readonly"
+               description="JGLOBAL_FIELD_ID_DESC"/>
+
+        <field name="created_by" type="createdby" default=""
+               label="COM_FERRIT_FORM_LBL_USER_CREATED_BY"
+               description="COM_FERRIT_FORM_DESC_USER_CREATED_BY"/>
+
+        <field
+                name="state"
+                type="list"
+                label="JSTATUS"
+                description="JFIELD_PUBLISHED_DESC"
+                class="inputbox"
+                size="1"
+                default="1">
+            <option value="1">JPUBLISHED</option>
+            <option value="0">JUNPUBLISHED</option>
+            <option value="-2">JTRASHED</option>
+        </field>
+
+        <field type="sql" name="parent_id"
+               label="COM_FERRIT_PARENT_ID_LBL"
+               description="COM_FERRIT_PARENT_ID_DESC"
+               query="select ru.id,  u.name from #__ferrit_users as ru join #__users as u on ru.user_id=u.id"
+               key_field="id"
+               value_field="name"
+                >
+            <option value="1">COM_FERRIT_ROOT_USER</option>
+        </field>
+        <field type="hidden" name="user_id" default="0"/>
+        <field type="sql" name="usergroup_id" description="COM_FERRIT_USERGROUP_FIELD_DESC"
+               label="COM_FERRIT_USERGROUP_FIELD_LBL"
+               query="select id, title from #__ferrit_usergroups" key_field="id" value_field="title"></field>
+
+        <field name="balance_adjust_value" type="text" filter="num" label="COM_FERRIT_BALANCE_ADJUST_VALUE_LBL"
+                description="COM_FERRIT_BALANCE_ADJUST_VALUE_DESC" default="0"/>
+        <field name="balance_adjust_note" type="text" label="COM_FERRIT_BALANCE_ADJUST_NOTE_LBL"
+                description="COM_FERRIT_BALANCE_ADJUST_NOTE_DESC" default=""/>
+
+        <field name="checked_out" type="hidden" filter="unset"/>
+        <field name="checked_out_time" type="hidden" filter="unset"/>
+
+    </fieldset>
+
+</form>

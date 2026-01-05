@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="component" version="3.0" method="upgrade">
+  <name>com_ferrit</name>
+  <author>AsmuZ</author>
+  <copyright><![CDATA[(c) 2016 Vasiliy Asmuz]]></copyright>
+  <license>GNU/GPL http://www.gnu.org/copyleft/gpl.html</license>
+  <authorEmail>asmuz@mail.ru</authorEmail>
+  <authorUrl>http://www.asmuz.ru/</authorUrl>
+  <version>1.0.16</version>
+  <description><![CDATA[COM_FERRIT_INSTALL_DESC]]></description>
+  <install>
+    <sql>
+      <file driver="mysql" charset="utf8">sql/install.mysql.utf8.sql</file>
+    </sql>
+  </install>
+  <uninstall>
+    <sql>
+      <file driver="mysql" charset="utf8">sql/uninstall.mysql.utf8.sql</file>
+    </sql>
+  </uninstall>
+  <files folder="site">
+    <file>controller.php</file>
+    <file>ferrit.php</file>
+    <file>index.html</file>
+    <file>router.php</file>
+    <folder>assets</folder>
+    <folder>controllers</folder>
+    <folder>helpers</folder>
+    <folder>layouts</folder>
+    <folder>models</folder>
+    <folder>views</folder>
+  </files>
+  <languages folder="languages">
+    <language tag="ru-RU">site/ru-RU/ru-RU.com_ferrit.ini</language>
+  </languages>
+  <administration>
+    <menu img="components/com_ferrit/assets/images/s_com_ferrit.png">COM_FERRIT</menu>
+    <submenu>
+      <menu img="components/com_ferrit/assets/images/s_users.png" link="option=com_ferrit&amp;view=users" view="users" alt="Ferrit/Users">COM_FERRIT_TITLE_USERS</menu>
+      <menu img="components/com_ferrit/assets/images/s_campaign.png" link="option=com_ferrit&amp;view=campaigns" view="campaigns" alt="Ferrit/Campaigns">COM_FERRIT_TITLE_CAMPAIGNS</menu>
+      <menu img="s_paymentsystems.png" link="option=com_ferrit&amp;view=paymentsystems" view="paymentsystems" alt="Ferrit/Paymentsystems">COM_FERRIT_TITLE_PAYMENTSYSTEMS</menu>
+      <menu img="s_withdraws.png" link="option=com_ferrit&amp;view=withdraws" view="withdraws" alt="Ferrit/Withdraws">COM_FERRIT_TITLE_WITHDRAWS</menu>
+      <menu img="s_usergroups.png" link="option=com_ferrit&amp;view=usergroups" view="usergroups" alt="Ferrit/Usergroups">COM_FERRIT_TITLE_USERGROUPS</menu>
+      <menu img="s_withdraws.png" link="option=com_ferrit&amp;view=transactions" view="transactions" alt="Ferrit/Transactions">COM_FERRIT_TITLE_TRANSACTIONS</menu>
+    </submenu>
+    <files folder="administrator">
+      <file>access.xml</file>
+      <file>config.xml</file>
+      <file>controller.php</file>
+      <file>ferrit.php</file>
+      <file>index.html</file>
+      <folder>assets</folder>
+      <folder>controllers</folder>
+      <folder>helpers</folder>
+      <folder>models</folder>
+      <folder>sql</folder>
+      <folder>tables</folder>
+      <folder>views</folder>
+    </files>
+    <languages folder="languages">
+      <language tag="ru-RU">administrator/ru-RU/ru-RU.com_ferrit.ini</language>
+      <language tag="ru-RU">administrator/ru-RU/ru-RU.com_ferrit.sys.ini</language>
+    </languages>
+  </administration>
+</extension>

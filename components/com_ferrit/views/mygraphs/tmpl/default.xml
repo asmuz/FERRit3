@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<metadata>
+	<layout title="COM_FERRIT_TITLE_LIST_VIEW_MY_GRAPHS" option="View">
+        <message>
+                        <![CDATA[COM_FERRIT_TITLE_LIST_VIEW_MY_GRAPHS_DESC]]>
+        </message>
+	</layout>
+    <fields name="request">
+    <fieldset
+            name="request"
+            label="COM_FERRIT_FIELDSET_ITEM_ID_SELECT_LABEL">
+        <field name="graph_type"
+               type="list"
+               default="Spacetree"
+               validate="options"
+               label="COM_FERRIT_SELECT_GRAPH_TYPE_LBL"
+               description="COM_FERRIT_SELECT_GRAPH_TYPE_DESC">
+            <option value="RGraph">COM_FERRIT_TYPE_RADIAL_GRAPH</option>
+            <option value="ST">COM_FERRIT_TYPE_SPACE_TREE</option>
+
+        </field>
+    </fieldset>
+    </fields>
+</metadata>

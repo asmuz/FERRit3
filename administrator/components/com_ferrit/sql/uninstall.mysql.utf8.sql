@@ -1,0 +1,11 @@
+DROP TABLE IF EXISTS `#__ferrit_campaign_levels`;
+DROP TABLE IF EXISTS `#__ferrit_campaigns`;
+DROP TABLE IF EXISTS `#__ferrit_campaigns_to_items`;
+DROP TABLE IF EXISTS `#__ferrit_payments`;
+DROP TABLE IF EXISTS `#__ferrit_paymentsystems`;
+DROP TABLE IF EXISTS `#__ferrit_profiles`;
+DROP TABLE IF EXISTS `#__ferrit_sales`;
+DROP TABLE IF EXISTS `#__ferrit_usergroups`;
+DROP TABLE IF EXISTS `#__ferrit_users`;
+DROP TABLE IF EXISTS `#__ferrit_users_paymentsystems`;
+DROP TABLE IF EXISTS `#__ferrit_withdraws`;

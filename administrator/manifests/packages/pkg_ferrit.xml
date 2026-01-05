@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" version="3.0" method="upgrade">
+  <name>pkg_ferrit</name>
+  <author>AsmuZ</author>
+  <copyright><![CDATA[(c) 2016 Vasiliy Asmuz]]></copyright>
+  <license>GNU/GPL http://www.gnu.org/copyleft/gpl.html</license>
+  <authorEmail>asmuz@mail.ru</authorEmail>
+  <authorUrl>http://www.asmuz.ru/</authorUrl>
+  <version>1.0.16</version>
+  <packagename>ferrit</packagename>
+  <description><![CDATA[PKG_FERRIT_INSTALL_DESC]]></description>
+  <files folder="archives">
+    <file type="component" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/com_ferrit-1.0.16.zip">com_ferrit-1.0.16.zip</file>
+    <file type="plugin" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/plg_system_ferrit.zip">plg_system_ferrit.zip</file>
+    <file type="plugin" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/plg_system_ferrit.zip">plg_system_ferrit.zip</file>
+    <file type="plugin" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/plg_user_ferrit.zip">plg_user_ferrit.zip</file>
+    <file type="plugin" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/plg_user_ferrit.zip">plg_user_ferrit.zip</file>
+    <file type="plugin" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/plg_content_ferritlink.zip">plg_content_ferritlink.zip</file>
+    <file type="plugin" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/plg_content_ferritlink.zip">plg_content_ferritlink.zip</file>
+    <file type="module" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/mod_ferrit_wages-1.0.16.zip">mod_ferrit_wages-1.0.16.zip</file>
+    <file type="module" id="/home/users1/l/laoney/domains/ferrit.laoney.ru/tmp/build-2016-06-25 12:57:04/mod_ferrit_link-1.0.16.zip">mod_ferrit_link-1.0.16.zip</file>
+  </files>
+</extension>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+/**
+ * @copyright	Copyright (c) 2014 alx. All rights reserved.
+ * @license		GNU General Public License version 2 or later; see LICENSE.txt
+ */
+-->
+<extension type="plugin" version="3.0" group="system" method="upgrade">
+	<name>plg_system_referrers_jshopping</name>
+	<author/>
+	<creationDate>December 2014</creationDate>
+	<copyright>Copyright (c) 2014 alx. All rights reserved.</copyright>
+	<license>GNU General Public License version 2 or later; see LICENSE.txt</license>
+	<authorEmail/>
+	<authorUrl/>
+	<version>1.0.16</version>
+	<description>
+	<![CDATA[
+		
+	]]>
+	</description>
+
+	<files>
+		<filename plugin="ferrit_jshopping">ferrit_jshopping.php</filename>
+		<filename>index.html</filename>
+	</files>
+
+	<languages>
+		<language tag="en-GB">en-GB.plg_system_ferrit_jshopping.ini</language>
+		<language tag="en-GB">en-GB.plg_system_ferrit_jshopping.sys.ini</language>
+		<language tag="ru-RU">ru-RU.plg_system_ferrit_jshopping.ini</language>
+		<language tag="ru-RU">ru-RU.plg_system_ferrit_jshopping.sys.ini</language>
+	</languages>
+
+	<config>
+		<fields name="params">
+			<fieldset name="basic" addfieldpath="/plugins/system/referrers_jshopping/fields">
+                <field type="OrderStatus" name="status" label="FIELD_ORDER_STATUS_LBL" description="FIELD_ORDER_STATUS_DESC"/>
+
+                <field type="list" name="order_total" label="SUBTOTAL_OR_TOTAL_LBL" description="SUBTOTAL_OR_TOTAL_DESC" default="order_subtotal">
+                    <option value="order_subtotal">ORDER_SUBTOTAL_OPTION</option>
+                    <option value="order_total">ORDER_TOTAL_OPTION</option>
+                </field>
+
+			</fieldset>
+		</fields>
+	</config>
+<scriptfile>plg_ferrit_jshopping.php</scriptfile></extension>

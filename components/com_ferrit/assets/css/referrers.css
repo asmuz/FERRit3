@@ -1,0 +1,8 @@
+.filter-select.hidden-phone select {
+    width: 100%;
+}
+
+i.icon-unpayed {width: 16px; height: 16px; background: url('../img/money_delete.png') top left no-repeat; }
+i.icon-payed {width: 16px; height: 16px; background: url('../img/money_add.png') top left no-repeat;}
+
+.btn-wrapper {display: inline-block;}

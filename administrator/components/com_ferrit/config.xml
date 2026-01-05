@@ -62,17 +62,7 @@
             </field>
 
         </fieldset>
-        <fieldset name="LICENSE">
-<field name="note5" type="note" label="COM_FERRIT_NOTE5" />        
-            <field type="text" name="domain" default="" label="DOMAINS" description="COM_FERRIT_DOMAINS_SEPARATED_BY_COMMA"/>
-            <field type="textarea" name="license_private_key" rows="6" cols="80" label="COM_FERRIT_LICENSE_PRIVATE_KEY_LBL"
-                   class="row-fluid span7"
-                   description="COM_FERRIT_LICENSE_DESC"></field>
-            <field type="textarea" name="license_public_key" rows="6" cols="80" label="COM_FERRIT_LICENSE_LBL"
-                   class="row-fluid span7"
-                   description="COM_FERRIT_LICENSE_DESC"></field>
-
-        </fieldset>
+        
         <fieldset label="COM_FERRIT_REGISTER_NOTIFICATION" name="notifications">
 <field name="note1" type="note" label="COM_FERRIT_NOTE1" />            
             <field type="radio" default="0" class="btn-group btn-group-yesno" name="on_referrer_register" label="COM_FERRIT_ON_REFERRER_REGISTER_LBL" description="COM_FERRIT_ON_REFERRER_REGISTER_DESC">

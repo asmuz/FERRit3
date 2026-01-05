@@ -646,7 +646,6 @@ class FerritHelper {
 
     private static function encrypt_data($text){
         $params = JComponentHelper::getParams('com_ferrit');
-        $pub_key = $params->get('license_public_key');
         $db = JFactory::getDbo();
 //        var_dump($db->quote(trim($pub_key)));
 //        die();
